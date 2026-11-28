@@ -5,11 +5,11 @@
    Breakpoints: 600px, 900px.
 ------------------------------------------------------------------------------------------------- */
 
-/* Funnel Sans, variable weight 300–800 */
+/* Syne, variable weight 400–800 (latin subset, from Google Fonts) */
 @font-face {
-  font-family: "Funnel Sans";
-  src: url("../fonts/funnel-sans.woff2") format("woff2");
-  font-weight: 300 800;
+  font-family: "Syne";
+  src: url("../fonts/syne.woff2") format("woff2");
+  font-weight: 400 800;
   font-style: normal;
   font-display: swap;
 }
@@ -26,12 +26,12 @@
   --color-brand: #F2552C;   /* coral: title, mark and menu */
   --muted: color-mix(in srgb, currentColor 65%, transparent);
 
-  --font: "Funnel Sans", system-ui, sans-serif;
+  --font: "Syne", system-ui, sans-serif;
 
   --text-label: 0.8125rem;
   --text-body:  clamp(1rem, 0.94rem + 0.25vw, 1.1875rem);
   --text-lede:  clamp(1.5rem, 1rem + 2vw, 2.75rem);
-  --text-title: clamp(2.75rem, 1rem + 7.5vw, 9.5rem);
+  --text-title: clamp(1.75rem, 0.25rem + 6.2vw, 7.5rem);   /* Syne runs wide: sized so the longest word fits a phone */
 
   --pad: clamp(1rem, 2.2vw, 2rem);          /* page edge */
   --gap: clamp(0.75rem, 1.6vw, 1.5rem);     /* between columns */
@@ -211,7 +211,7 @@ a {
 .hero__title {
   color: var(--color-brand);
   font-family: var(--font);
-  font-size: calc(100cqw / 6.3);
+  font-size: calc(100cqw / 11.5);
   font-weight: 800;
   line-height: 0.8;
   letter-spacing: -0.01em;
