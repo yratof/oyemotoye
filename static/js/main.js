@@ -31,7 +31,7 @@
   let queued = false;
   const update = () => {
     queued = false;
-    mark.dataset.mark = scrollY > innerHeight * 0.6 ? "shown" : "hidden";
+    mark.dataset.mark = scrollY > innerHeight * 0.75 ? "shown" : "hidden";
   };
   addEventListener("scroll", () => {
     if (!queued) { queued = true; requestAnimationFrame(update); }

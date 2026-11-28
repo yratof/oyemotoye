@@ -178,8 +178,8 @@ a {
   flex-direction: column;
   justify-content: flex-end;
   gap: var(--gap);
-  height: 82vh;
-  height: 82svh;
+  height: 100vh;
+  height: 100svh;
   padding: var(--bar) var(--pad) var(--pad);
   isolation: isolate;
   overflow: hidden;
@@ -221,6 +221,11 @@ a {
 }
 
 .hero__logo { width: 100%; height: auto; }
+
+/* Phones and small tablets: the title turns white over the film */
+@media (max-width: 899.98px) {
+  .hero__title { color: #fff; }
+}
 
 @keyframes rise {
   from { opacity: 0; transform: translateY(0.12em); }
