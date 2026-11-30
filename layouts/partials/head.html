@@ -7,4 +7,5 @@
 <link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ .Permalink }}">
 {{- end }}
 <link rel="preload" href="{{ "fonts/syne.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+{{- /* fingerprinted so phones never keep an old copy */}}
+{{- with resources.Get "css/style.css" | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}

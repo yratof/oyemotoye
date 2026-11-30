@@ -9,6 +9,6 @@
     {{ block "main" . }}{{ end }}
   </main>
   {{ partial "footer.html" . }}
-  <script src="{{ "js/main.js" | relURL }}" defer></script>
+  {{ with resources.Get "js/main.js" | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}
 </body>
 </html>
