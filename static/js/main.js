@@ -26,7 +26,7 @@
 // The small corner mark shows once the posts have slid up over the big front-page title
 // (the title itself never leaves the screen, it holds still underneath).
 (() => {
-  const mark = document.querySelector(".topbar__mark[data-mark]");
+  const mark = document.querySelector(".mark[data-mark]");
   if (!mark) return;
   let queued = false;
   const update = () => {

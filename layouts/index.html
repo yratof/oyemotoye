@@ -3,10 +3,10 @@
 <div class="hero" id="top" data-episode="hav">
   <video class="hero__video" src="{{ "video/hero.mp4" | relURL }}" poster="{{ "video/hero-poster.jpg" | relURL }}"
          autoplay muted loop playsinline preload="auto" aria-hidden="true" data-hero-video></video>
-  {{- /* When the lino-print logo exists: set params.logo in hugo.toml to its path under static/ */}}
-  <h1 class="hero__title" data-hero>
-    {{- with site.Params.logo }}<img class="hero__logo" src="{{ . | relURL }}" alt="{{ site.Title }}">{{ else }}{{ site.Title }}{{ end -}}
-  </h1>
+  {{- with site.Params.logo }}
+  <img class="hero__eyes" src="{{ . | relURL }}" alt="" width="520" height="636" fetchpriority="high">
+  {{- end }}
+  <h1 class="hero__title" data-hero>{{ site.Title }}</h1>
 </div>
 
 <div class="posts">

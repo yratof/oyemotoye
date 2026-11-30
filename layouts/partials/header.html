@@ -1,5 +1,8 @@
+{{- /* Outside the top bar on purpose: the bar is its own layer, and the screen blend only reaches the page from here */}}
+<a class="mark" href="{{ "/" | relLangURL }}" aria-label="{{ site.Title }}, {{ i18n "toFront" }}"{{ if .IsHome }} data-mark="hidden"{{ end }}>
+  {{- with site.Params.logo }}<img src="{{ . | relURL }}" alt="" width="520" height="636">{{ else }}{{ site.Title }}{{ end -}}
+</a>
 <header class="topbar">
-  <a class="topbar__mark" href="{{ "/" | relLangURL }}" aria-label="{{ site.Title }}, {{ i18n "toFront" }}"{{ if .IsHome }} data-mark="hidden"{{ end }}>{{ site.Title }}</a>
   <nav class="lang" aria-label="{{ i18n "language" }}">
     {{- range .AllTranslations }}
     <a class="lang__option" href="{{ .RelPermalink }}" hreflang="{{ .Language.LanguageCode }}" lang="{{ .Language.LanguageCode }}"

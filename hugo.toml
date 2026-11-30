@@ -9,7 +9,7 @@ defaultContentLanguageInSubdir = false
 
 [params]
   description = "øye mot øye"
-  # logo = "logo.png"   # the lino-print logo, placed in static/; replaces the text title
+  logo = "img/logo.webp"   # the animated lino-print eyes (white ink on black, screened over the page)
 
 [languages]
   [languages.nb]

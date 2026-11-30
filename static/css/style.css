@@ -138,15 +138,33 @@ a {
   text-decoration: none;
 }
 
-.topbar__mark {
+/* The animated eyes in the corner. The file is white ink on black: "screen" drops the black
+   and lets the ink glow over whatever scrolls underneath */
+.mark {
+  position: fixed;
+  top: 0.5rem;
+  left: var(--pad);
+  z-index: 60;
+  display: block;
+  width: 4.25rem;
+  color: var(--color-brand);
   font-size: 1.0625rem;
   font-weight: 800;
   text-transform: uppercase;
-  letter-spacing: 0.01em;
+  text-decoration: none;
+  mix-blend-mode: screen;
   transition: opacity 0.4s var(--ease-out), transform 0.4s var(--ease-out);
 }
 
-.topbar__mark[data-mark="hidden"] {
+.mark img {
+  width: 100%;
+  height: auto;
+  /* soften the cut edge of the print block so it melts into the page */
+  -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 72%, transparent 100%);
+}
+
+.mark[data-mark="hidden"] {
   opacity: 0;
   transform: translateY(-0.4rem);
   pointer-events: none;
@@ -154,6 +172,7 @@ a {
 
 
 .lang {
+  margin-left: auto;
   display: flex;
   gap: 0.9em;
   font-weight: 600;
@@ -201,6 +220,7 @@ a {
   position: absolute;
   inset: 0;
   z-index: -1;
+  pointer-events: none;
   background: linear-gradient(to bottom,
     rgb(10 36 51 / 0.45) 0%, rgb(10 36 51 / 0.1) 22%, rgb(10 36 51 / 0.1) 55%, rgb(10 36 51 / 0.6) 100%);
 }
@@ -220,7 +240,21 @@ a {
   animation: rise 0.9s 0.1s var(--ease-out) both;
 }
 
-.hero__logo { width: 100%; height: auto; }
+/* The big eyes over the film, screened so only the white ink shows */
+.hero__eyes {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: -1;
+  width: auto;
+  height: min(58svh, 95vw);
+  transform: translate(-50%, -58%);
+  mix-blend-mode: screen;
+  pointer-events: none;
+  /* soften the cut edge of the print block so it melts into the page */
+  -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 72%, transparent 100%);
+}
 
 /* Phones and small tablets: the title turns white over the film */
 @media (max-width: 899.98px) {
