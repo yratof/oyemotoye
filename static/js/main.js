@@ -23,22 +23,6 @@
   document.addEventListener("visibilitychange", () => (document.hidden ? clearInterval(timer) : run()));
 })();
 
-// The small corner mark shows once the posts have slid up over the big front-page title
-// (the title itself never leaves the screen, it holds still underneath).
-(() => {
-  const mark = document.querySelector(".mark[data-mark]");
-  if (!mark) return;
-  let queued = false;
-  const update = () => {
-    queued = false;
-    mark.dataset.mark = scrollY > innerHeight * 0.75 ? "shown" : "hidden";
-  };
-  addEventListener("scroll", () => {
-    if (!queued) { queued = true; requestAnimationFrame(update); }
-  }, { passive: true });
-  update();
-})();
-
 // Front-page film: stays on its poster frame for visitors who prefer reduced motion,
 // and pauses while the tab is hidden.
 (() => {

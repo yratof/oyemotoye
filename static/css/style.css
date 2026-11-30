@@ -164,11 +164,6 @@ a {
   mask-image: radial-gradient(closest-side, #000 72%, transparent 100%);
 }
 
-.mark[data-mark="hidden"] {
-  opacity: 0;
-  transform: translateY(-0.4rem);
-  pointer-events: none;
-}
 
 
 .lang {
@@ -238,22 +233,6 @@ a {
   text-transform: uppercase;
   white-space: nowrap;
   animation: rise 0.9s 0.1s var(--ease-out) both;
-}
-
-/* The big eyes over the film, screened so only the white ink shows */
-.hero__eyes {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  z-index: -1;
-  width: auto;
-  height: min(58svh, 95vw);
-  transform: translate(-50%, -58%);
-  mix-blend-mode: screen;
-  pointer-events: none;
-  /* soften the cut edge of the print block so it melts into the page */
-  -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent 100%);
-  mask-image: radial-gradient(closest-side, #000 72%, transparent 100%);
 }
 
 /* Phones and small tablets: the title turns white over the film */
