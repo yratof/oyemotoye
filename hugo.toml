@@ -8,6 +8,7 @@ defaultContentLanguage = "nb"
 defaultContentLanguageInSubdir = false
 
 [params]
+  siteURL = "https://xn--yemotye-p1af.no"   # absolute address for link previews (baseURL stays "/")
   description = "øye mot øye"
   logo = "img/logo.webp"   # the animated lino-print eyes (white ink on black, screened over the page)
 
