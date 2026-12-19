@@ -26,7 +26,7 @@ The week calls itself a meeting place where everyone gets to talk to everyone, a
 
 {{< figure src="arendalsuka_09.jpg" caption="Here, but somewhere else" >}}
 
-{{< figure src="arendalsuka_10.jpg" caption="Commitment, face to face" >}}
+{{< figure src="arendalsuka_10.jpg" caption="Power, listening. Acting mayor Inger Brokka de Ruiter" >}}
 
 {{< figure src="arendalsuka_11.jpg" caption="Best seats in the house" >}}
 

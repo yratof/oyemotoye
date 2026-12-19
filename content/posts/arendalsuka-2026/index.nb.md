@@ -26,7 +26,7 @@ Uka kaller seg en møteplass der alle skal få snakke med alle, og alle vil det 
 
 {{< figure src="arendalsuka_09.jpg" caption="Til stede, men et annet sted" >}}
 
-{{< figure src="arendalsuka_10.jpg" caption="Engasjement, ansikt til ansikt" >}}
+{{< figure src="arendalsuka_10.jpg" caption="Makta lytter. Fungerende ordfører Inger Brokka de Ruiter" >}}
 
 {{< figure src="arendalsuka_11.jpg" caption="Beste plass i salen" >}}
 
