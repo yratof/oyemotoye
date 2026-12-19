@@ -306,13 +306,14 @@ a {
   margin-top: clamp(2rem, 6vw, 5rem);
 }
 
-/* Text: the first paragraph large, the rest set like a book, indented, no gaps */
+/* Text: the first paragraph large, the rest in short blocks with air between them */
 .prose > p:first-child {
   max-width: 34em;
   margin-bottom: 1.25em;
   font-size: var(--text-lede);
   line-height: 1.12;
   letter-spacing: -0.012em;
+  text-wrap: balance;
 }
 
 .prose > p:not(:first-child) {
@@ -320,7 +321,12 @@ a {
 }
 
 .prose > p:not(:first-child) + p:not(.more) {
-  text-indent: 2em;
+  margin-top: 1em;
+}
+
+/* A closing line on its own: even lines, no lone word at the end */
+.prose > p:last-child:not(:first-child):not(.more) {
+  text-wrap: balance;
 }
 
 .prose .more {
@@ -339,7 +345,7 @@ a {
 
   .post__text {
     grid-column: 5 / 13;
-    margin-top: 0;
+    margin-top: clamp(3rem, 6vw, 6rem);
   }
 
   .prose > p:not(:first-child):not(.more) {
